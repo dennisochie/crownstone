@@ -32,7 +32,7 @@ document.querySelectorAll("form[data-fs]").forEach((f) => {
       f.reset();
       msg.className = "msg ok";
       msg.textContent =
-        "Thank you for contacting Crownstone Gold Refinery. Your enquiry has been received. Our team will get back to you.";
+        "Thank you for contacting Crownstone Gold Solutions. Your enquiry has been received. Our team will get back to you.";
     } catch {
       msg.className = "msg no";
       msg.textContent =
